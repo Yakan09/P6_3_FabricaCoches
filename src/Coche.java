@@ -10,4 +10,18 @@ public class Coche{
     int numPlazas = 7; //Por defecto sera 5
 
 
+
+    public Coche() {
+        this.matricula = null;
+    }
+
+    public Coche(String matricula) {
+        this.matricula = matricula;
+    }
+
+    public Coche(String marca, String modelo, String color) {
+        this.marca = marca;
+        this.modelo = modelo;
+        this.color = color;
+    }
 }
